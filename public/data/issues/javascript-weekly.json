@@ -1,6 +1,6 @@
 {
   "id": "javascript-weekly",
-  "checkedAt": "2026-11-29",
+  "checkedAt": "2026-11-30",
   "issues": [
     {
       "title": "Bundler-free npm imports in the browser",
