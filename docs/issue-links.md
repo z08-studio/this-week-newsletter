@@ -12,6 +12,8 @@ The HN #04 refresh on 2026-11-20 was verified in a public browser session. Its p
 
 The HN #05 refresh on 2026-11-27 uses the public article read in Chrome. Its publication timestamp, 60 discussion links, and cover were matched to the local edition. The archive and reader preserve the published text, including its typography.
 
+The Skills #05 refresh on 2026-12-02 uses the publication's RSS feed. The canonical post and feed agree on the published text and all 45 recommendation links.
+
 Special cases handled during review:
 
 - Console's main RSS includes sponsored tool destinations. The snapshot instead uses its real [newsletter archive](https://console.dev/newsletter) and dated issue pages.
@@ -27,7 +29,6 @@ Special cases handled during review:
 | Publication | Individual links | Treatment |
 | --- | ---: | --- |
 | This Week in AI | 2 | Both numbered issues verified in the public feed, plus the archive |
-| This Week in Skills | 1 | The first published issue, plus the archive |
 | Benedict's Newsletter | 1 | The public sample linked from the subscription page; the full archive is explicitly labeled Subscriber archive |
 | This Week in Crypto | 0 | No individual link verified in the public feed during this pass; provide the publication and archive |
 | Dense Discovery | 0 | Automated issue retrieval was blocked; provide the official archive instead of inventing issue URLs |
