@@ -12,6 +12,8 @@ The HN #04 refresh on 2026-11-20 was verified in a public browser session. Its p
 
 The HN #05 refresh on 2026-11-27 uses the public article read in Chrome. Its publication timestamp, 60 discussion links, and cover were matched to the local edition. The archive and reader preserve the published text, including its typography.
 
+The HN #06 refresh on 2026-12-04 uses the published Substack article. The archive and reader preserve its 60 discussion links in publication order.
+
 The Skills #05 refresh on 2026-12-02 uses the publication's RSS feed. The canonical post and feed agree on the published text and all 45 recommendation links.
 
 Special cases handled during review:

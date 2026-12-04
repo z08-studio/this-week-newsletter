@@ -644,6 +644,11 @@
     "sourceUrl": "https://thisweekinhn.substack.com/feed",
     "issues": [
       {
+        "title": "This Week in HN #06",
+        "url": "https://thisweekinhn.substack.com/p/this-week-in-hn-06",
+        "publishedAt": "2026-12-04"
+      },
+      {
         "title": "This Week in HN #05",
         "url": "https://thisweekinhn.substack.com/p/this-week-in-hn-05",
         "publishedAt": "2026-11-27"
@@ -652,11 +657,6 @@
         "title": "This Week in HN #04",
         "url": "https://thisweekinhn.substack.com/p/this-week-in-hn-04",
         "publishedAt": "2026-11-20"
-      },
-      {
-        "title": "This Week in Crypto #03",
-        "url": "https://thisweekinhn.substack.com/p/this-week-in-crypto-03",
-        "publishedAt": "2026-11-19"
       }
     ],
     "archiveUrl": "https://thisweekinhn.substack.com/archive"
