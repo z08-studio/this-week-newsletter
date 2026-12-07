@@ -1,6 +1,6 @@
 {
   "id": "postgres-weekly",
-  "checkedAt": "2026-12-06",
+  "checkedAt": "2026-12-07",
   "issues": [
     {
       "title": "What if Postgres worked more like SQLite?",

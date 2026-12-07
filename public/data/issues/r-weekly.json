@@ -1,6 +1,6 @@
 {
   "id": "r-weekly",
-  "checkedAt": "2026-12-06",
+  "checkedAt": "2026-12-07",
   "issues": [
     {
       "title": "R Weekly 2026-W49 The NOT_CRAN Line, covr 4.0.0, MCP Servers as Packages",
