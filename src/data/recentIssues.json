@@ -22,10 +22,15 @@
     "archiveUrl": "https://androidweekly.net/archive"
   },
   "architecture-weekly": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://www.architecture-weekly.com/feed",
     "archiveUrl": "https://www.architecture-weekly.com/archive",
     "issues": [
+      {
+        "title": "Unblissful ignorance and its consequences",
+        "url": "https://www.architecture-weekly.com/p/unblissful-ignorance-and-their-consequences",
+        "publishedAt": "2026-12-07"
+      },
       {
         "title": "Make the change easy, then make the easy change",
         "url": "https://www.architecture-weekly.com/p/make-the-change-easy-then-make-the",
@@ -35,11 +40,6 @@
         "title": "On EventStorming, collaboration, LLMs and how to glue that",
         "url": "https://www.architecture-weekly.com/p/on-eventstorming-collaboration-llms",
         "publishedAt": "2026-11-09"
-      },
-      {
-        "title": "Thoughts on Dynamic Consistency Boundary",
-        "url": "https://www.architecture-weekly.com/p/thoughts-on-dynamic-consistency-boundary",
-        "publishedAt": "2026-10-19"
       }
     ]
   },
@@ -78,7 +78,7 @@
     "archiveUrl": "https://fs.blog/brain-food/"
   },
   "changelog-news": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://changelog.com/news/feed",
     "issues": [
       {
@@ -172,7 +172,7 @@
     ]
   },
   "frontend-focus": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://frontendfoc.us/rss/",
     "issues": [
       {
@@ -194,7 +194,7 @@
     "archiveUrl": "https://frontendfoc.us/issues"
   },
   "go-weekly": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://golangweekly.com/rss/",
     "issues": [
       {
@@ -235,9 +235,14 @@
     "archiveUrl": "https://buttondown.com/hacker-newsletter/archive/"
   },
   "import-ai": {
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://importai.substack.com/feed",
     "issues": [
+      {
+        "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+        "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+        "publishedAt": "2026-12-07"
+      },
       {
         "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
         "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
@@ -247,11 +252,6 @@
         "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
         "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
         "publishedAt": "2026-11-23"
-      },
-      {
-        "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-        "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
-        "publishedAt": "2026-11-16"
       }
     ],
     "archiveUrl": "https://importai.substack.com/archive"
@@ -279,7 +279,7 @@
     "archiveUrl": "https://iosdevweekly.com/issues"
   },
   "javascript-weekly": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://javascriptweekly.com/rss/",
     "issues": [
       {
@@ -320,9 +320,14 @@
     "archiveUrl": "https://kotlinweekly.net/"
   },
   "llvm-weekly": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://llvmweekly.org/rss.xml",
     "issues": [
+      {
+        "title": "LLVM Weekly - #675, December 7th 2026",
+        "url": "https://llvmweekly.org/issue/675",
+        "publishedAt": "2026-12-07"
+      },
       {
         "title": "LLVM Weekly - #674, November 30th 2026",
         "url": "https://llvmweekly.org/issue/674",
@@ -332,16 +337,11 @@
         "title": "LLVM Weekly - #673, November 23rd 2026",
         "url": "https://llvmweekly.org/issue/673",
         "publishedAt": "2026-11-23"
-      },
-      {
-        "title": "LLVM Weekly - #672, November 16th 2026",
-        "url": "https://llvmweekly.org/issue/672",
-        "publishedAt": "2026-11-16"
       }
     ]
   },
   "node-weekly": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://nodeweekly.com/rss/",
     "issues": [
       {
@@ -363,7 +363,7 @@
     "archiveUrl": "https://nodeweekly.com/issues"
   },
   "postgres-weekly": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://postgresweekly.com/rss/",
     "archiveUrl": "https://postgresweekly.com/issues",
     "issues": [
@@ -406,9 +406,14 @@
     ]
   },
   "r-weekly": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://rweekly.org/atom.xml",
     "issues": [
+      {
+        "title": "R Weekly 2026-W50 ggpyramid, Python - R translation, ggmosaic",
+        "url": "https://rweekly.org/2026-W50.html",
+        "publishedAt": "2026-12-07"
+      },
       {
         "title": "R Weekly 2026-W49 The NOT_CRAN Line, covr 4.0.0, MCP Servers as Packages",
         "url": "https://rweekly.org/2026-W49.html",
@@ -418,11 +423,6 @@
         "title": "R Weekly 2026-W47 Friction Worth Keeping, Balloon Accidents, Semantic Segmentation",
         "url": "https://rweekly.org/2026-W47.html",
         "publishedAt": "2026-11-16"
-      },
-      {
-        "title": "R Weekly 2026-W46 Mizu, MCP, Modelling",
-        "url": "https://rweekly.org/2026-W46.html",
-        "publishedAt": "2026-11-09"
       }
     ],
     "archiveUrl": "https://rweekly.org/archive"
@@ -450,7 +450,7 @@
     "archiveUrl": "https://ramikrispin.substack.com/archive"
   },
   "react-status": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://react.statuscode.com/rss/",
     "issues": [
       {
@@ -472,7 +472,7 @@
     "archiveUrl": "https://react.statuscode.com/issues"
   },
   "recomendo": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://www.recomendo.com/feed",
     "archiveUrl": "https://www.recomendo.com/archive",
     "issues": [
@@ -494,7 +494,7 @@
     ]
   },
   "register-spill": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://registerspill.thorstenball.com/feed",
     "archiveUrl": "https://registerspill.thorstenball.com/archive",
     "issues": [
@@ -537,7 +537,7 @@
     ]
   },
   "ruby-weekly": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://rubyweekly.com/rss/",
     "issues": [
       {
@@ -578,7 +578,7 @@
     "archiveUrl": "https://softwareleadweekly.com/issues/"
   },
   "sre-weekly": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://sreweekly.com/feed/",
     "issues": [
       {
@@ -596,9 +596,14 @@
     ]
   },
   "this-week-in-ai": {
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://thatweekinai.substack.com/feed",
     "issues": [
+      {
+        "title": "This Week in AI #06",
+        "url": "https://thatweekinai.substack.com/p/this-week-in-ai-06",
+        "publishedAt": "2026-12-07"
+      },
       {
         "title": "This Week in AI #05",
         "url": "https://thatweekinai.substack.com/p/this-week-in-ai-05",
@@ -608,17 +613,12 @@
         "title": "This Week in AI #04",
         "url": "https://thatweekinai.substack.com/p/this-week-in-ai-04",
         "publishedAt": "2026-11-23"
-      },
-      {
-        "title": "This Week in AI #03",
-        "url": "https://thatweekinai.substack.com/p/this-week-in-ai-03",
-        "publishedAt": "2026-11-16"
       }
     ],
     "archiveUrl": "https://thatweekinai.substack.com/archive"
   },
   "this-week-in-crypto": {
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://thatweekincrypto.substack.com/feed",
     "issues": [
       {
@@ -640,7 +640,7 @@
     "archiveUrl": "https://thatweekincrypto.substack.com/archive"
   },
   "this-week-in-hn": {
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://thisweekinhn.substack.com/feed",
     "issues": [
       {
@@ -662,7 +662,7 @@
     "archiveUrl": "https://thisweekinhn.substack.com/archive"
   },
   "this-week-in-matrix": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://matrix.org/atom.xml",
     "archiveUrl": "https://matrix.org/blog/category/this-week-in-matrix/",
     "issues": [
@@ -684,9 +684,14 @@
     ]
   },
   "this-week-in-obsidian": {
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://thisweekinobsidian.substack.com/feed",
     "issues": [
+      {
+        "title": "This Week in Obsidian #51",
+        "url": "https://thisweekinobsidian.substack.com/p/this-week-in-obsidian-51",
+        "publishedAt": "2026-12-08"
+      },
       {
         "title": "This Week in Obsidian #50",
         "url": "https://thisweekinobsidian.substack.com/p/this-week-in-obsidian-50",
@@ -696,17 +701,12 @@
         "title": "This Week in Obsidian #49",
         "url": "https://thisweekinobsidian.substack.com/p/this-week-in-obsidian-49",
         "publishedAt": "2026-11-24"
-      },
-      {
-        "title": "This Week in Obsidian #48",
-        "url": "https://thisweekinobsidian.substack.com/p/this-week-in-obsidian-48",
-        "publishedAt": "2026-11-17"
       }
     ],
     "archiveUrl": "https://thisweekinobsidian.substack.com/archive"
   },
   "this-week-in-plasma": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://blogs.kde.org/categories/this-week-in-plasma/index.xml",
     "archiveUrl": "https://blogs.kde.org/categories/this-week-in-plasma/",
     "issues": [
@@ -728,7 +728,7 @@
     ]
   },
   "this-week-in-rust": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://this-week-in-rust.org/rss.xml",
     "issues": [
       {
@@ -749,7 +749,7 @@
     ]
   },
   "this-week-in-skills": {
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://thisweekinskills.substack.com/feed",
     "issues": [
       {
@@ -793,7 +793,7 @@
     "archiveUrl": "https://jamesclear.com/3-2-1"
   },
   "tw93-weekly": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://weekly.tw93.fun/rss.xml",
     "issues": [
       {
@@ -814,7 +814,7 @@
     ]
   },
   "weekly-thing": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "sourceUrl": "https://weekly.thingelstad.com/feed.xml",
     "issues": [
       {

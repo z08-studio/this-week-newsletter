@@ -1,6 +1,6 @@
 {
   "id": "node-weekly",
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
   "issues": [
     {
       "title": "Why Node's event loop monitor can miss a 3-second stall",
