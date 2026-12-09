@@ -749,9 +749,14 @@
     ]
   },
   "this-week-in-skills": {
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
     "sourceUrl": "https://thisweekinskills.substack.com/feed",
     "issues": [
+      {
+        "title": "This Week in Skills #06",
+        "url": "https://thisweekinskills.substack.com/p/this-week-in-skills-06",
+        "publishedAt": "2026-12-09"
+      },
       {
         "title": "This Week in Skills #05",
         "url": "https://thisweekinskills.substack.com/p/this-week-in-skills-05",
@@ -761,11 +766,6 @@
         "title": "This Week in Skills #04",
         "url": "https://thisweekinskills.substack.com/p/this-week-in-skills-04",
         "publishedAt": "2026-11-25"
-      },
-      {
-        "title": "This Week in Skills #03",
-        "url": "https://thisweekinskills.substack.com/p/this-week-in-skills-03",
-        "publishedAt": "2026-11-18"
       }
     ],
     "archiveUrl": "https://thisweekinskills.substack.com/archive"

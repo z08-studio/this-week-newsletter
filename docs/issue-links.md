@@ -16,6 +16,8 @@ The HN #06 refresh on 2026-12-04 uses the published Substack article. The archiv
 
 The Skills #05 refresh on 2026-12-02 uses the publication's RSS feed. The canonical post and feed agree on the published text and all 45 recommendation links.
 
+The Skills #06 refresh on 2026-12-09 uses the publication's RSS feed. The canonical post and feed agree on the six categories and all 45 recommendations in publication order.
+
 Special cases handled during review:
 
 - Console's main RSS includes sponsored tool destinations. The snapshot instead uses its real [newsletter archive](https://console.dev/newsletter) and dated issue pages.
