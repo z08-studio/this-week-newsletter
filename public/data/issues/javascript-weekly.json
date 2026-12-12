@@ -1,6 +1,6 @@
 {
   "id": "javascript-weekly",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-12",
   "issues": [
     {
       "title": "Why ESLint isn't being rewritten in Rust",
