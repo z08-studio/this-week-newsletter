@@ -22,7 +22,7 @@
     "archiveUrl": "https://androidweekly.net/archive"
   },
   "architecture-weekly": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://www.architecture-weekly.com/feed",
     "archiveUrl": "https://www.architecture-weekly.com/archive",
     "issues": [
@@ -78,7 +78,7 @@
     "archiveUrl": "https://fs.blog/brain-food/"
   },
   "changelog-news": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://changelog.com/news/feed",
     "issues": [
       {
@@ -172,7 +172,7 @@
     ]
   },
   "frontend-focus": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://frontendfoc.us/rss/",
     "issues": [
       {
@@ -194,7 +194,7 @@
     "archiveUrl": "https://frontendfoc.us/issues"
   },
   "go-weekly": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://golangweekly.com/rss/",
     "issues": [
       {
@@ -279,7 +279,7 @@
     "archiveUrl": "https://iosdevweekly.com/issues"
   },
   "javascript-weekly": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://javascriptweekly.com/rss/",
     "issues": [
       {
@@ -320,7 +320,7 @@
     "archiveUrl": "https://kotlinweekly.net/"
   },
   "llvm-weekly": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://llvmweekly.org/rss.xml",
     "issues": [
       {
@@ -341,7 +341,7 @@
     ]
   },
   "node-weekly": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://nodeweekly.com/rss/",
     "issues": [
       {
@@ -363,7 +363,7 @@
     "archiveUrl": "https://nodeweekly.com/issues"
   },
   "postgres-weekly": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://postgresweekly.com/rss/",
     "archiveUrl": "https://postgresweekly.com/issues",
     "issues": [
@@ -406,9 +406,14 @@
     ]
   },
   "r-weekly": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://rweekly.org/atom.xml",
     "issues": [
+      {
+        "title": "R Weekly 2026-W51 Year in review, Unix File Modes, Conjuring Data",
+        "url": "https://rweekly.org/2026-W51.html",
+        "publishedAt": "2026-12-14"
+      },
       {
         "title": "R Weekly 2026-W50 ggpyramid, Python - R translation, ggmosaic",
         "url": "https://rweekly.org/2026-W50.html",
@@ -418,11 +423,6 @@
         "title": "R Weekly 2026-W49 The NOT_CRAN Line, covr 4.0.0, MCP Servers as Packages",
         "url": "https://rweekly.org/2026-W49.html",
         "publishedAt": "2026-11-30"
-      },
-      {
-        "title": "R Weekly 2026-W47 Friction Worth Keeping, Balloon Accidents, Semantic Segmentation",
-        "url": "https://rweekly.org/2026-W47.html",
-        "publishedAt": "2026-11-16"
       }
     ],
     "archiveUrl": "https://rweekly.org/archive"
@@ -450,7 +450,7 @@
     "archiveUrl": "https://ramikrispin.substack.com/archive"
   },
   "react-status": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://react.statuscode.com/rss/",
     "issues": [
       {
@@ -472,7 +472,7 @@
     "archiveUrl": "https://react.statuscode.com/issues"
   },
   "recomendo": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://www.recomendo.com/feed",
     "archiveUrl": "https://www.recomendo.com/archive",
     "issues": [
@@ -494,7 +494,7 @@
     ]
   },
   "register-spill": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://registerspill.thorstenball.com/feed",
     "archiveUrl": "https://registerspill.thorstenball.com/archive",
     "issues": [
@@ -537,7 +537,7 @@
     ]
   },
   "ruby-weekly": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://rubyweekly.com/rss/",
     "issues": [
       {
@@ -578,9 +578,13 @@
     "archiveUrl": "https://softwareleadweekly.com/issues/"
   },
   "sre-weekly": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://sreweekly.com/feed/",
     "issues": [
+      {
+        "title": "SRE Weekly Issue #547",
+        "url": "https://sreweekly.com/sre-weekly-issue-547/"
+      },
       {
         "title": "SRE Weekly Issue #546",
         "url": "https://sreweekly.com/sre-weekly-issue-546/"
@@ -588,10 +592,6 @@
       {
         "title": "SRE Weekly Issue #545",
         "url": "https://sreweekly.com/sre-weekly-issue-545/"
-      },
-      {
-        "title": "SRE Weekly Issue #544",
-        "url": "https://sreweekly.com/sre-weekly-issue-544/"
       }
     ]
   },
@@ -662,7 +662,7 @@
     "archiveUrl": "https://thisweekinhn.substack.com/archive"
   },
   "this-week-in-matrix": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://matrix.org/atom.xml",
     "archiveUrl": "https://matrix.org/blog/category/this-week-in-matrix/",
     "issues": [
@@ -706,7 +706,7 @@
     "archiveUrl": "https://thisweekinobsidian.substack.com/archive"
   },
   "this-week-in-plasma": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://blogs.kde.org/categories/this-week-in-plasma/index.xml",
     "archiveUrl": "https://blogs.kde.org/categories/this-week-in-plasma/",
     "issues": [
@@ -728,7 +728,7 @@
     ]
   },
   "this-week-in-rust": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://this-week-in-rust.org/rss.xml",
     "issues": [
       {
@@ -793,9 +793,14 @@
     "archiveUrl": "https://jamesclear.com/3-2-1"
   },
   "tw93-weekly": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://weekly.tw93.fun/rss.xml",
     "issues": [
+      {
+        "title": "第294期 - 小自行车",
+        "url": "https://weekly.tw93.fun/posts/294",
+        "publishedAt": "2026-12-14"
+      },
       {
         "title": "第293期 - 西溪水杉",
         "url": "https://weekly.tw93.fun/posts/293",
@@ -805,16 +810,11 @@
         "title": "第292期 - 亚运公园",
         "url": "https://weekly.tw93.fun/posts/292",
         "publishedAt": "2026-11-30"
-      },
-      {
-        "title": "第291期 - 晚秋良渚",
-        "url": "https://weekly.tw93.fun/posts/291",
-        "publishedAt": "2026-11-23"
       }
     ]
   },
   "weekly-thing": {
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "sourceUrl": "https://weekly.thingelstad.com/feed.xml",
     "issues": [
       {
