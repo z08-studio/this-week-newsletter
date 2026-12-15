@@ -1,6 +1,6 @@
 {
   "id": "postgres-weekly",
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-15",
   "issues": [
     {
       "title": "Does Postgres need a bug tracker?",
