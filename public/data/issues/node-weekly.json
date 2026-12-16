@@ -1,6 +1,6 @@
 {
   "id": "node-weekly",
-  "checkedAt": "2026-12-15",
+  "checkedAt": "2026-12-16",
   "issues": [
     {
       "title": "A proposal that could double Node HTTP server throughput",
