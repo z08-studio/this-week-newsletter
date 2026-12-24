@@ -1,6 +1,6 @@
 {
   "id": "javascript-weekly",
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-24",
   "issues": [
     {
       "title": "Bun 1.5 compiles JavaScript to machine code",
