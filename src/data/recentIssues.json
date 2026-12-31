@@ -22,7 +22,7 @@
     "archiveUrl": "https://androidweekly.net/archive"
   },
   "architecture-weekly": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://www.architecture-weekly.com/feed",
     "archiveUrl": "https://www.architecture-weekly.com/archive",
     "issues": [
@@ -78,7 +78,7 @@
     "archiveUrl": "https://fs.blog/brain-food/"
   },
   "changelog-news": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://changelog.com/news/feed",
     "issues": [
       {
@@ -172,7 +172,7 @@
     ]
   },
   "frontend-focus": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://frontendfoc.us/rss/",
     "issues": [
       {
@@ -194,7 +194,7 @@
     "archiveUrl": "https://frontendfoc.us/issues"
   },
   "go-weekly": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://golangweekly.com/rss/",
     "issues": [
       {
@@ -235,7 +235,7 @@
     "archiveUrl": "https://buttondown.com/hacker-newsletter/archive/"
   },
   "import-ai": {
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://importai.substack.com/feed",
     "issues": [
       {
@@ -279,7 +279,7 @@
     "archiveUrl": "https://iosdevweekly.com/issues"
   },
   "javascript-weekly": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://javascriptweekly.com/rss/",
     "issues": [
       {
@@ -320,7 +320,7 @@
     "archiveUrl": "https://kotlinweekly.net/"
   },
   "llvm-weekly": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://llvmweekly.org/rss.xml",
     "issues": [
       {
@@ -341,7 +341,7 @@
     ]
   },
   "node-weekly": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://nodeweekly.com/rss/",
     "issues": [
       {
@@ -363,7 +363,7 @@
     "archiveUrl": "https://nodeweekly.com/issues"
   },
   "postgres-weekly": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://postgresweekly.com/rss/",
     "archiveUrl": "https://postgresweekly.com/issues",
     "issues": [
@@ -406,7 +406,7 @@
     ]
   },
   "r-weekly": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://rweekly.org/atom.xml",
     "issues": [
       {
@@ -450,7 +450,7 @@
     "archiveUrl": "https://ramikrispin.substack.com/archive"
   },
   "react-status": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://react.statuscode.com/rss/",
     "issues": [
       {
@@ -472,7 +472,7 @@
     "archiveUrl": "https://react.statuscode.com/issues"
   },
   "recomendo": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://www.recomendo.com/feed",
     "archiveUrl": "https://www.recomendo.com/archive",
     "issues": [
@@ -494,7 +494,7 @@
     ]
   },
   "register-spill": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://registerspill.thorstenball.com/feed",
     "archiveUrl": "https://registerspill.thorstenball.com/archive",
     "issues": [
@@ -537,7 +537,7 @@
     ]
   },
   "ruby-weekly": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://rubyweekly.com/rss/",
     "issues": [
       {
@@ -578,7 +578,7 @@
     "archiveUrl": "https://softwareleadweekly.com/issues/"
   },
   "sre-weekly": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://sreweekly.com/feed/",
     "issues": [
       {
@@ -596,9 +596,14 @@
     ]
   },
   "this-week-in-ai": {
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://thatweekinai.substack.com/feed",
     "issues": [
+      {
+        "title": "This Week in AI #08",
+        "url": "https://thatweekinai.substack.com/p/this-week-in-ai-08",
+        "publishedAt": "2026-12-21"
+      },
       {
         "title": "This Week in AI #07",
         "url": "https://thatweekinai.substack.com/p/this-week-in-ai-07",
@@ -608,41 +613,41 @@
         "title": "This Week in AI #06",
         "url": "https://thatweekinai.substack.com/p/this-week-in-ai-06",
         "publishedAt": "2026-12-07"
-      },
-      {
-        "title": "This Week in AI #05",
-        "url": "https://thatweekinai.substack.com/p/this-week-in-ai-05",
-        "publishedAt": "2026-11-30"
       }
     ],
     "archiveUrl": "https://thatweekinai.substack.com/archive"
   },
   "this-week-in-crypto": {
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://thatweekincrypto.substack.com/feed",
     "issues": [
+      {
+        "title": "This Week in Crypto #09",
+        "url": "https://thatweekincrypto.substack.com/p/this-week-in-crypto-09",
+        "publishedAt": "2026-12-31"
+      },
+      {
+        "title": "This Week in Crypto #08",
+        "url": "https://thatweekincrypto.substack.com/p/this-week-in-crypto-08",
+        "publishedAt": "2026-12-24"
+      },
       {
         "title": "This Week in Crypto #07",
         "url": "https://thatweekincrypto.substack.com/p/this-week-in-crypto-07",
         "publishedAt": "2026-12-17"
-      },
-      {
-        "title": "This Week in Crypto #06",
-        "url": "https://thatweekincrypto.substack.com/p/this-week-in-crypto-06",
-        "publishedAt": "2026-12-10"
-      },
-      {
-        "title": "This Week in Crypto #05",
-        "url": "https://thatweekincrypto.substack.com/p/this-week-in-crypto-05",
-        "publishedAt": "2026-12-03"
       }
     ],
     "archiveUrl": "https://thatweekincrypto.substack.com/archive"
   },
   "this-week-in-hn": {
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://thisweekinhn.substack.com/feed",
     "issues": [
+      {
+        "title": "This Week in HN #09",
+        "url": "https://thisweekinhn.substack.com/p/this-week-in-hn-09",
+        "publishedAt": "2026-12-25"
+      },
       {
         "title": "This Week in HN #08",
         "url": "https://thisweekinhn.substack.com/p/this-week-in-hn-08",
@@ -652,17 +657,12 @@
         "title": "This Week in HN #07",
         "url": "https://thisweekinhn.substack.com/p/this-week-in-hn-07",
         "publishedAt": "2026-12-11"
-      },
-      {
-        "title": "This Week in HN #06",
-        "url": "https://thisweekinhn.substack.com/p/this-week-in-hn-06",
-        "publishedAt": "2026-12-04"
       }
     ],
     "archiveUrl": "https://thisweekinhn.substack.com/archive"
   },
   "this-week-in-matrix": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://matrix.org/atom.xml",
     "archiveUrl": "https://matrix.org/blog/category/this-week-in-matrix/",
     "issues": [
@@ -684,29 +684,29 @@
     ]
   },
   "this-week-in-obsidian": {
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://thisweekinobsidian.substack.com/feed",
     "issues": [
       {
-        "title": "This Week in Obsidian #52",
-        "url": "https://thisweekinobsidian.substack.com/p/this-week-in-obsidian-52",
-        "publishedAt": "2026-12-15"
+        "title": "This Week in Obsidian #54",
+        "url": "https://thisweekinobsidian.substack.com/p/this-week-in-obsidian-54",
+        "publishedAt": "2026-12-29"
       },
       {
-        "title": "This Week in Obsidian #51",
-        "url": "https://thisweekinobsidian.substack.com/p/this-week-in-obsidian-51",
-        "publishedAt": "2026-12-08"
+        "title": "This Week in AI #09",
+        "url": "https://thisweekinobsidian.substack.com/p/this-week-in-ai-09",
+        "publishedAt": "2026-12-28"
       },
       {
-        "title": "This Week in Obsidian #50",
-        "url": "https://thisweekinobsidian.substack.com/p/this-week-in-obsidian-50",
-        "publishedAt": "2026-12-01"
+        "title": "This Week in Obsidian #53",
+        "url": "https://thisweekinobsidian.substack.com/p/this-week-in-obsidian-53",
+        "publishedAt": "2026-12-22"
       }
     ],
     "archiveUrl": "https://thisweekinobsidian.substack.com/archive"
   },
   "this-week-in-plasma": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://blogs.kde.org/categories/this-week-in-plasma/index.xml",
     "archiveUrl": "https://blogs.kde.org/categories/this-week-in-plasma/",
     "issues": [
@@ -728,9 +728,14 @@
     ]
   },
   "this-week-in-rust": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://this-week-in-rust.org/rss.xml",
     "issues": [
+      {
+        "title": "This Week in Rust 684",
+        "url": "https://this-week-in-rust.org/blog/2026/12/30/this-week-in-rust-684/",
+        "publishedAt": "2026-12-30"
+      },
       {
         "title": "This Week in Rust 683",
         "url": "https://this-week-in-rust.org/blog/2026/12/23/this-week-in-rust-683/",
@@ -740,32 +745,27 @@
         "title": "This Week in Rust 682",
         "url": "https://this-week-in-rust.org/blog/2026/12/16/this-week-in-rust-682/",
         "publishedAt": "2026-12-16"
-      },
-      {
-        "title": "This Week in Rust 681",
-        "url": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681/",
-        "publishedAt": "2026-12-09"
       }
     ]
   },
   "this-week-in-skills": {
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://thisweekinskills.substack.com/feed",
     "issues": [
+      {
+        "title": "This Week in Skills #09",
+        "url": "https://thisweekinskills.substack.com/p/this-week-in-skills-09",
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "title": "This Week in Skills #08",
+        "url": "https://thisweekinskills.substack.com/p/this-week-in-skills-08",
+        "publishedAt": "2026-12-23"
+      },
       {
         "title": "This Week in Skills #07",
         "url": "https://thisweekinskills.substack.com/p/this-week-in-skills-07",
         "publishedAt": "2026-12-16"
-      },
-      {
-        "title": "This Week in Skills #06",
-        "url": "https://thisweekinskills.substack.com/p/this-week-in-skills-06",
-        "publishedAt": "2026-12-09"
-      },
-      {
-        "title": "This Week in Skills #05",
-        "url": "https://thisweekinskills.substack.com/p/this-week-in-skills-05",
-        "publishedAt": "2026-12-02"
       }
     ],
     "archiveUrl": "https://thisweekinskills.substack.com/archive"
@@ -793,7 +793,7 @@
     "archiveUrl": "https://jamesclear.com/3-2-1"
   },
   "tw93-weekly": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://weekly.tw93.fun/rss.xml",
     "issues": [
       {
@@ -814,7 +814,7 @@
     ]
   },
   "weekly-thing": {
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "sourceUrl": "https://weekly.thingelstad.com/feed.xml",
     "issues": [
       {
