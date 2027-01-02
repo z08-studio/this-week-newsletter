@@ -22,7 +22,7 @@
     "archiveUrl": "https://androidweekly.net/archive"
   },
   "architecture-weekly": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://www.architecture-weekly.com/feed",
     "archiveUrl": "https://www.architecture-weekly.com/archive",
     "issues": [
@@ -78,7 +78,7 @@
     "archiveUrl": "https://fs.blog/brain-food/"
   },
   "changelog-news": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://changelog.com/news/feed",
     "issues": [
       {
@@ -172,7 +172,7 @@
     ]
   },
   "frontend-focus": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://frontendfoc.us/rss/",
     "issues": [
       {
@@ -194,7 +194,7 @@
     "archiveUrl": "https://frontendfoc.us/issues"
   },
   "go-weekly": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://golangweekly.com/rss/",
     "issues": [
       {
@@ -235,7 +235,7 @@
     "archiveUrl": "https://buttondown.com/hacker-newsletter/archive/"
   },
   "import-ai": {
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://importai.substack.com/feed",
     "issues": [
       {
@@ -279,7 +279,7 @@
     "archiveUrl": "https://iosdevweekly.com/issues"
   },
   "javascript-weekly": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://javascriptweekly.com/rss/",
     "issues": [
       {
@@ -320,7 +320,7 @@
     "archiveUrl": "https://kotlinweekly.net/"
   },
   "llvm-weekly": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://llvmweekly.org/rss.xml",
     "issues": [
       {
@@ -341,7 +341,7 @@
     ]
   },
   "node-weekly": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://nodeweekly.com/rss/",
     "issues": [
       {
@@ -363,7 +363,7 @@
     "archiveUrl": "https://nodeweekly.com/issues"
   },
   "postgres-weekly": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://postgresweekly.com/rss/",
     "archiveUrl": "https://postgresweekly.com/issues",
     "issues": [
@@ -406,7 +406,7 @@
     ]
   },
   "r-weekly": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://rweekly.org/atom.xml",
     "issues": [
       {
@@ -450,7 +450,7 @@
     "archiveUrl": "https://ramikrispin.substack.com/archive"
   },
   "react-status": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://react.statuscode.com/rss/",
     "issues": [
       {
@@ -472,7 +472,7 @@
     "archiveUrl": "https://react.statuscode.com/issues"
   },
   "recomendo": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://www.recomendo.com/feed",
     "archiveUrl": "https://www.recomendo.com/archive",
     "issues": [
@@ -494,7 +494,7 @@
     ]
   },
   "register-spill": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://registerspill.thorstenball.com/feed",
     "archiveUrl": "https://registerspill.thorstenball.com/archive",
     "issues": [
@@ -537,7 +537,7 @@
     ]
   },
   "ruby-weekly": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://rubyweekly.com/rss/",
     "issues": [
       {
@@ -578,7 +578,7 @@
     "archiveUrl": "https://softwareleadweekly.com/issues/"
   },
   "sre-weekly": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://sreweekly.com/feed/",
     "issues": [
       {
@@ -596,7 +596,7 @@
     ]
   },
   "this-week-in-ai": {
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://thatweekinai.substack.com/feed",
     "issues": [
       {
@@ -618,7 +618,7 @@
     "archiveUrl": "https://thatweekinai.substack.com/archive"
   },
   "this-week-in-crypto": {
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://thatweekincrypto.substack.com/feed",
     "issues": [
       {
@@ -640,9 +640,14 @@
     "archiveUrl": "https://thatweekincrypto.substack.com/archive"
   },
   "this-week-in-hn": {
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://thisweekinhn.substack.com/feed",
     "issues": [
+      {
+        "title": "This Week in HN #10",
+        "url": "https://thisweekinhn.substack.com/p/this-week-in-hn-10",
+        "publishedAt": "2027-01-01"
+      },
       {
         "title": "This Week in HN #09",
         "url": "https://thisweekinhn.substack.com/p/this-week-in-hn-09",
@@ -652,17 +657,12 @@
         "title": "This Week in HN #08",
         "url": "https://thisweekinhn.substack.com/p/this-week-in-hn-08",
         "publishedAt": "2026-12-18"
-      },
-      {
-        "title": "This Week in HN #07",
-        "url": "https://thisweekinhn.substack.com/p/this-week-in-hn-07",
-        "publishedAt": "2026-12-11"
       }
     ],
     "archiveUrl": "https://thisweekinhn.substack.com/archive"
   },
   "this-week-in-matrix": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://matrix.org/atom.xml",
     "archiveUrl": "https://matrix.org/blog/category/this-week-in-matrix/",
     "issues": [
@@ -684,7 +684,7 @@
     ]
   },
   "this-week-in-obsidian": {
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://thisweekinobsidian.substack.com/feed",
     "issues": [
       {
@@ -706,10 +706,15 @@
     "archiveUrl": "https://thisweekinobsidian.substack.com/archive"
   },
   "this-week-in-plasma": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://blogs.kde.org/categories/this-week-in-plasma/index.xml",
     "archiveUrl": "https://blogs.kde.org/categories/this-week-in-plasma/",
     "issues": [
+      {
+        "title": "This Fortnight in Plasma: Many Performance and UI Improvements",
+        "url": "https://blogs.kde.org/2027/01/02/this-fortnight-in-plasma-many-performance-and-ui-improvements/",
+        "publishedAt": "2027-01-02"
+      },
       {
         "title": "This Week in Plasma: End-of-Year Goodies",
         "url": "https://blogs.kde.org/2026/12/19/this-week-in-plasma-end-of-year-goodies/",
@@ -719,16 +724,11 @@
         "title": "This Week in Plasma: Tiling Animations and a Better Time Zone Chooser Map",
         "url": "https://blogs.kde.org/2026/12/12/this-week-in-plasma-tiling-animations-and-a-better-time-zone-chooser-map/",
         "publishedAt": "2026-12-12"
-      },
-      {
-        "title": "This Week in Plasma: Rearrange-able System Tray Icons",
-        "url": "https://blogs.kde.org/2026/12/05/this-week-in-plasma-rearrange-able-system-tray-icons/",
-        "publishedAt": "2026-12-05"
       }
     ]
   },
   "this-week-in-rust": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://this-week-in-rust.org/rss.xml",
     "issues": [
       {
@@ -749,7 +749,7 @@
     ]
   },
   "this-week-in-skills": {
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://thisweekinskills.substack.com/feed",
     "issues": [
       {
@@ -793,7 +793,7 @@
     "archiveUrl": "https://jamesclear.com/3-2-1"
   },
   "tw93-weekly": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://weekly.tw93.fun/rss.xml",
     "issues": [
       {
@@ -814,7 +814,7 @@
     ]
   },
   "weekly-thing": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "sourceUrl": "https://weekly.thingelstad.com/feed.xml",
     "issues": [
       {
